@@ -1,4 +1,4 @@
-const INPUT: &str = include_str!("../../pkgs/day_01/input.txt");
+const INPUT: &str = include_str!("../../../pkgs/day_01/input.txt");
 
 pub fn main() {
     let input_vec: Vec<String> = INPUT.lines().map(String::from).collect();
@@ -58,7 +58,7 @@ mod tests {
     #[case((20,0), "R", 20, 0)]
     #[case((1,1), "R", 2, 99)]
     #[case((20,0), "L", 50, 70)]
-    fn count_test(
+    fn y25d01_count_test(
         #[case] expected: (i64, i64),
         #[case] direction: &str,
         #[case] spin: i64,

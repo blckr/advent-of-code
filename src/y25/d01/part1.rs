@@ -1,4 +1,4 @@
-const INPUT: &str = include_str!("../../pkgs/day_01/input.txt");
+const INPUT: &str = include_str!("../../../pkgs/day_01/input.txt");
 
 pub fn main() {
     let input_vec: Vec<String> = INPUT.lines().map(String::from).collect();
