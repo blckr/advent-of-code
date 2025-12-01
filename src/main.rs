@@ -5,7 +5,7 @@ mod day_01;
 fn main() {
     let args: Vec<String> = env::args().collect();
 
-    if args.len() < 1 {
+    if args.len() < 2 {
         eprintln!("Usage: {} <day>.<part>", args[0]);
         eprintln!("Example: {} 1.1 (Day 1, Part 1)", args[0]);
         std::process::exit(1);
