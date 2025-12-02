@@ -9,9 +9,6 @@ pub fn main() {
 
     for range in input_vec.iter() {
         if let Some((start, end)) = range.split_once('-') {
-            // println!("Start: {}", start);
-            // println!("End: {}", end);
-
             let start_val: u64 = match start.trim().parse() {
                 Ok(val) => val,
                 Err(e) => {
@@ -60,14 +57,6 @@ fn is_invalid(value: u64) -> bool {
 
         for i in 0..splits.len() - 1 {
             if splits.iter().nth(i) == splits.iter().nth(i + 1) {
-                println!(
-                    // "splt: {}, Split i: {}, Ele1: {:?}, Ele2: {:?}",
-                    // splt,
-                    // i,
-                    // splits.iter().nth(i),
-                    // splits.iter().nth(i + 1)
-                );
-
                 if i == splits.len() - 2 {
                     // println!("Return true;");
                     return true;
