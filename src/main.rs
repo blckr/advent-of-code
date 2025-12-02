@@ -16,6 +16,8 @@ fn main() {
     match project {
         "25.1.1" => y25::d01::part1::main(),
         "25.1.2" => y25::d01::part2::main(),
+        "25.2.1" => y25::d02::part1::main(),
+        "25.2.2" => y25::d02::part2::main(),
 
         "1" => y25::d01::part2::main(),
 
