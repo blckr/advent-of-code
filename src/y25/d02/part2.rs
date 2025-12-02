@@ -43,8 +43,9 @@ fn is_invalid(value: u64) -> bool {
     // let val_len = value.ilog10() + 1;
 
     let val_str = value.to_string();
+    let val_len = val_str.len();
 
-    for splt in 1..val_str.len() {
+    for splt in 1..(val_len / 2) + 1 {
         let splits: Vec<&str> = val_str
             .as_bytes()
             .chunks(splt)
@@ -52,6 +53,10 @@ fn is_invalid(value: u64) -> bool {
             .collect();
 
         // println!("Splits: {:#?}", splits);
+
+        if splits.iter().last().map(|ele| ele.len()) != Some(splt) {
+            continue;
+        }
 
         for i in 0..splits.len() - 1 {
             if splits.iter().nth(i) == splits.iter().nth(i + 1) {
