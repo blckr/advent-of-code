@@ -1,4 +1,5 @@
 const INPUT: &str = include_str!("../../../pkgs/y25/d04/input.txt");
+// const INPUT: &str = include_str!("../../../pkgs/y25/d04/example.txt");
 
 pub fn main() {
     let mut field: Vec<Vec<char>> = INPUT.lines().map(|line| line.chars().collect()).collect();
