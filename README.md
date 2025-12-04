@@ -10,7 +10,7 @@ If you plan to use my code, I recommend recreating the following folder structur
 ├── Cargo.toml
 ├── flake.lock
 ├── flake.nix
-├── inputs
+├── inputs (not included in this Repository)
 │   └── y25
 │       ├── d01
 │       │   ├── input.txt
