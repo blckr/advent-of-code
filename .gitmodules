@@ -1,0 +1,3 @@
+[submodule "inputs"]
+	path = inputs
+	url = git@codeberg-blckr:blckr/advent-of-code-riddles.git
