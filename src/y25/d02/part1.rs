@@ -1,4 +1,4 @@
-const INPUT: &str = include_str!("../../../pkgs/y25/d02/input.txt");
+const INPUT: &str = include_str!("../../../inputs/y25/d02/input.txt");
 
 pub fn main() {
     let mut result = 0;
