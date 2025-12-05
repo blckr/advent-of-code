@@ -37,6 +37,8 @@ pub fn main() {
         } else {
             //Compare Last Value with Value from Range
             let last = merge.last_mut().unwrap();
+
+            //When ranges overlap -> merge, otherwise just add
             if l <= last.1 + 1 {
                 last.1 = last.1.max(r);
             } else {
