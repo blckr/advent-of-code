@@ -41,7 +41,7 @@ cd advent-of-code
 
 ### Setting Up Your Input Files
 
-Since this repository does not include puzzle descriptions or personal input files (as requested by the Advent of Code creator), you need to set them up yourself:
+Since this repository does not include puzzle descriptions or personal input files, you need to set them up yourself:
 
 1. **Create the input directory structure:**
    ```bash
@@ -54,7 +54,6 @@ Since this repository does not include puzzle descriptions or personal input fil
 2. **Add your input files:**
    - Download your puzzle input from [adventofcode.com](https://adventofcode.com/)
    - Place `input.txt` in each day's folder (e.g., `inputs/y25/d01/input.txt`)
-   - Optionally add `README.md` with the puzzle description
 
 3. **(Optional) Use a private submodule:**
    If you want to version control your inputs in a private repository, you can use a git submodule. See the "Using a Private Submodule" section below.
@@ -88,7 +87,7 @@ If you're not using Nix, simply ignore `flake.nix` and `flake.lock`.
 
 ### Why Use a Submodule?
 
-If you want to version control your puzzle inputs and descriptions, but keep them private (respecting the Advent of Code creator's request), you can use a git submodule to reference a private repository.
+If you want to version control your puzzle inputs and descriptions, but keep them private, you can use a git submodule to reference a private repository.
 
 ### Setup Instructions
 
