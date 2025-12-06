@@ -48,7 +48,7 @@ pub fn main() {
     let mut op_cnt = 0;
     for calc in numbers {
         println!(
-            "Op: {:>1}, Calc: {:>5} ---- now: {:>12}, total: {:>12}",
+            "|--| Op: {:>1}, Calc: {:>5} |--| now: {:>12} |--| total: {:>12} |--|",
             operator[op_cnt], calc, res_calc_now, res_calc_total
         );
 
