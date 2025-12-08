@@ -30,8 +30,6 @@ fn main() {
         "25.6.2" => y25::d06::part2::main(),
         "25.7.1" => y25::d07::part1::main(),
         "25.7.2" => y25::d07::part2::main(Calculation::Efficient),
-        "25.7.2.1" => y25::d07::part2::main(Calculation::Efficient),
-        "25.7.2.2" => y25::d07::part2::main(Calculation::Recursive),
         "25.8.1" => y25::d08::part1::main(),
         "25.8.2" => y25::d08::part2::main(),
         "25.9.1" => y25::d09::part1::main(),
@@ -44,6 +42,9 @@ fn main() {
         "25.12.2" => y25::d12::part2::main(),
 
         "1" => y25::d01::part2::main(),
+
+        "25.7.2.1" => y25::d07::part2::main(Calculation::Efficient),
+        "25.7.2.2" => y25::d07::part2::main(Calculation::Recursive),
 
         _ => eprintln!("<Year (Last 2 Digits)>.<Day>.<Part> -> seperated by a point"),
     }
