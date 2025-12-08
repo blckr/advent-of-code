@@ -3,18 +3,35 @@ use std::collections::HashMap;
 const INPUT: &str = include_str!("../../../inputs/y25/d07/input.txt");
 // const INPUT: &str = include_str!("../../../inputs/y25/d07/example.txt");
 
-pub fn main() {
+pub enum Calculation {
+    Recursive,
+    Efficient,
+}
+
+pub fn main(calc_type: Calculation) {
     let data: Vec<Vec<char>> = INPUT.lines().map(|v| v.chars().collect()).collect();
 
     let start_col = data[0].iter().position(|&c| c == 'S').unwrap();
 
     println!("Total Rows: {}", data.len());
 
-    let mut full_tree = data.clone();
-    full_tree = populate_tree(full_tree);
+    let mut result = 0;
 
-    let mut memo = HashMap::new();
-    let result = build_tree(&full_tree, 2, start_col, &mut memo);
+    match calc_type {
+        Calculation::Recursive => {
+            let full_tree = populate_tree(data.clone());
+
+            let mut memo = HashMap::new();
+            result = build_tree(&full_tree, 2, start_col, &mut memo);
+        }
+        Calculation::Efficient => {
+            let result_vec = populate_tree_numbers(data);
+
+            for val in &result_vec[result_vec.len() - 1] {
+                result += val;
+            }
+        }
+    }
 
     println!("Timelines: {}", result);
 }
@@ -44,16 +61,17 @@ fn populate_tree(mut data: Vec<Vec<char>>) -> Vec<Vec<char>> {
         }
     }
 
-    for row in 0..row_len {
-        for col in 0..col_len {
-            print!("{}", data[row][col]);
-        }
-        println!("");
-    }
+    // for row in 0..row_len {
+    //     for col in 0..col_len {
+    //         print!("{}", data[row][col]);
+    //     }
+    //     println!("");
+    // }
 
     data
 }
 
+// Recursive and slow solution
 fn build_tree(
     data_copy: &Vec<Vec<char>>,
     row: usize,
@@ -90,4 +108,46 @@ fn build_tree(
 
     memo.insert((row, col), result);
     result
+}
+
+// Fast and Non-Recursive Solution
+fn populate_tree_numbers(data: Vec<Vec<char>>) -> Vec<Vec<usize>> {
+    let row_len = data.len();
+    let col_len = data[0].len();
+
+    let mut number_tree: Vec<Vec<usize>> = Vec::new();
+
+    for _ in 0..row_len {
+        number_tree.push(vec![0; col_len]);
+    }
+
+    for i in 0..col_len {
+        if data[0][i] == 'S' {
+            number_tree[0][i] = 1;
+        }
+    }
+
+    for row in 1..row_len {
+        for col in 0..col_len {
+            match data[row][col] {
+                '^' => {
+                    number_tree[row][col - 1] += number_tree[row - 1][col];
+                    number_tree[row][col + 1] += number_tree[row - 1][col];
+                }
+                '.' => {
+                    number_tree[row][col] += number_tree[row - 1][col];
+                }
+                _ => {}
+            }
+        }
+    }
+
+    // for row in 0..row_len {
+    //     for col in 0..col_len {
+    //         print!("{:>2} ", number_tree[row][col]);
+    //     }
+    //     println!("");
+    // }
+
+    number_tree
 }
