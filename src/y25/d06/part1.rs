@@ -1,10 +1,11 @@
-pub fn main(input: &str) {
+pub fn main(input: &str) -> usize {
     let data: Vec<Vec<&str>> = input
         .lines()
         .map(|line| line.split_whitespace().collect())
         .collect();
 
-    println!("{:#?}", data);
+    // println!("{:#?}", data);
+    println!("Trash Compactor");
 
     let num_rows = data.len() - 1;
     let num_cols = data[0].len();
@@ -34,7 +35,7 @@ pub fn main(input: &str) {
         result.push(res);
     }
 
-    println!("{:#?}", result);
+    // println!("{:#?}", result);
 
     let mut calc_res = 0;
 
@@ -42,5 +43,6 @@ pub fn main(input: &str) {
         calc_res += calculation;
     }
 
-    println!("calc_res: {}", calc_res);
+    println!("The Math Solution is: {}", calc_res);
+    calc_res as usize
 }

@@ -1,4 +1,4 @@
-pub fn main(input: &str) {
+pub fn main(input: &str) -> usize {
     let data: Vec<Vec<char>> = input.lines().map(|line| line.chars().collect()).collect();
 
     // println!("{:#?}", data);
@@ -29,7 +29,7 @@ pub fn main(input: &str) {
             }
         }
 
-        println!("{}", value);
+        // println!("{}", value);
         numbers.push(value);
     }
 
@@ -70,5 +70,6 @@ pub fn main(input: &str) {
         }
     }
 
-    println!("Res: {}", res_calc_total);
+    println!("The solution to the Math Homework is: {}", res_calc_total);
+    res_calc_total as usize
 }

@@ -1,4 +1,4 @@
-pub fn main(input: &str) {
+pub fn main(input: &str) -> usize {
     let mut field: Vec<Vec<char>> = input.lines().map(|line| line.chars().collect()).collect();
 
     let mut res = 0;
@@ -18,7 +18,8 @@ pub fn main(input: &str) {
         }
     }
 
-    println!("Total removed: {}", res);
+    println!("We removed {} Rolls of Paper", res);
+    res as usize
 }
 
 fn find_adjacent(field: &Vec<Vec<char>>, pos_x: i32, pos_y: i32) -> usize {

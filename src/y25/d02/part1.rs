@@ -1,4 +1,4 @@
-pub fn main(input: &str) {
+pub fn main(input: &str) -> usize {
     let mut result = 0;
 
     let input_vec: Vec<&str> = input.split(',').collect();
@@ -24,7 +24,7 @@ pub fn main(input: &str) {
             };
 
             for val in start_val..end_val + 1 {
-                println!("{}", val);
+                // println!("{}", val);
                 if is_invalid(val) {
                     result += val;
                 }
@@ -32,7 +32,7 @@ pub fn main(input: &str) {
         }
     }
 
-    println!("Result: {}", result);
+    result as usize
 }
 
 fn is_invalid(value: u64) -> bool {

@@ -1,10 +1,13 @@
 use crate::Calculation;
 use std::collections::HashMap;
 
-pub fn main(input: &str, calc_type: Calculation) {
+pub fn main(input: &str, calc_type: Calculation) -> usize {
     let data: Vec<Vec<char>> = input.lines().map(|v| v.chars().collect()).collect();
 
     let start_col = data[0].iter().position(|&c| c == 'S').unwrap();
+
+    println!("Laboratories:");
+    println!("This task can be done recursivly (slow) or fast!");
 
     println!("Total Rows: {}", data.len());
 
@@ -27,6 +30,7 @@ pub fn main(input: &str, calc_type: Calculation) {
     }
 
     println!("Timelines: {}", result);
+    result as usize
 }
 
 fn populate_tree(mut data: Vec<Vec<char>>) -> Vec<Vec<char>> {

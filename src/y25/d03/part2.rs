@@ -1,4 +1,4 @@
-pub fn main(input: &str) {
+pub fn main(input: &str) -> usize {
     let input_arr: Vec<String> = input.lines().map(String::from).collect();
     let mut res = 0u64;
 
@@ -8,7 +8,7 @@ pub fn main(input: &str) {
         println!("{}: {} ---- {}", val, r, res);
     }
 
-    println!("Res: {}", res);
+    res as usize
 }
 
 fn calculate_joltage(battery: &str) -> u64 {

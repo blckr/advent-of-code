@@ -1,9 +1,11 @@
-pub fn main(input: &str) {
+pub fn main(input: &str) -> usize {
     let data: Vec<&str> = input.lines().collect();
 
     let mut range: Vec<(usize, usize)> = Vec::new();
 
     let mut res: usize = 0;
+
+    println!("Ingredient Ranges");
 
     for i in 0..data.len() {
         if data[i].is_empty() {
@@ -49,5 +51,6 @@ pub fn main(input: &str) {
         res += r - l + 1;
     }
 
-    println!("Res: {}", res);
+    println!("There are  {} possible ingredients!", res);
+    res as usize
 }

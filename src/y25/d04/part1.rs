@@ -1,6 +1,13 @@
-pub fn main(input: &str) {
+pub fn main(input: &str) -> usize {
     let input_arr: Vec<&str> = input.lines().collect();
     let mut res = 0;
+
+    println!(
+        "The field is {}x{}={} large",
+        input_arr.len(),
+        input_arr[0].len(),
+        input_arr.len() * input_arr[0].len()
+    );
 
     for y in 0..input_arr.len() {
         // Changed: <= to <
@@ -14,7 +21,7 @@ pub fn main(input: &str) {
         }
     }
 
-    println!("Res: {}", res);
+    res as usize
 }
 
 fn find_adjacent(field: &[&str], pos_x: i32, pos_y: i32) -> usize {

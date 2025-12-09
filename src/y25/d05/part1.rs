@@ -1,10 +1,12 @@
-pub fn main(input: &str) {
+pub fn main(input: &str) -> usize {
     let data: Vec<&str> = input.lines().collect();
 
     let mut range: Vec<(usize, usize)> = Vec::new();
     let mut position = 0;
 
     let mut res = 0;
+
+    println!("Ingredient Ranges");
 
     for i in 0..data.len() {
         if data[i].is_empty() {
@@ -26,15 +28,16 @@ pub fn main(input: &str) {
     }
 
     for i in position + 1..data.len() {
-        println!("{}", data[i]);
+        // println!("{}", data[i]);
 
         if check_if_in_range(data[i].parse().unwrap_or(0), &range) {
-            println!("{} is in range : )", data[i]);
+            // println!("{} is in range : )", data[i]);
             res += 1;
         }
     }
 
-    println!("Res: {}", res);
+    println!("There are {} ingredients in the allowed ranges", res);
+    res as usize
 }
 
 fn check_if_in_range(val: usize, range: &Vec<(usize, usize)>) -> bool {

@@ -1,4 +1,4 @@
-pub fn main(input: &str) {
+pub fn main(input: &str) -> usize {
     let input_vec: Vec<String> = input.lines().map(String::from).collect();
 
     let mut position = 50;
@@ -11,12 +11,12 @@ pub fn main(input: &str) {
 
         let ret = count(dir_str, cnt, position);
 
-        println!("{}: {} ---> {}", line, position, ret.0);
+        // println!("{}: {} ---> {}", line, position, ret.0);
 
         position = ret.0;
         clicks += ret.1;
     }
-    println!("Sol: {}", clicks);
+    clicks as usize
 }
 
 fn count(direction: &str, mut count: i64, position: i64) -> (i64, i64) {

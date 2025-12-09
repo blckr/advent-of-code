@@ -1,6 +1,6 @@
 use std::collections::HashMap;
 
-pub fn main(input: &str) {
+pub fn main(input: &str) -> usize {
     let data: Vec<&str> = input.lines().collect();
     let mut junc_list: Vec<Junction> = Vec::new();
 
@@ -69,6 +69,7 @@ pub fn main(input: &str) {
     circuit_sizes.sort_by(|a, b| b.cmp(a));
     let result = circuit_sizes[0] * circuit_sizes[1] * circuit_sizes[2];
     println!("Answer: {}", result);
+    result
 }
 
 #[derive(Debug, Clone, Copy)]

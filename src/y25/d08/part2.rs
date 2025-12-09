@@ -1,6 +1,6 @@
 use std::collections::HashMap;
 
-pub fn main(input: &str) {
+pub fn main(input: &str) -> usize {
     let data: Vec<&str> = input.lines().collect();
 
     let mut junc_list: Vec<Junction> = Vec::new();
@@ -83,6 +83,7 @@ pub fn main(input: &str) {
 
     let coordinates = last_con_a.x * last_con_b.x;
     println!("{coordinates}");
+    coordinates as usize
 }
 
 #[derive(Debug, Clone, Copy)]
