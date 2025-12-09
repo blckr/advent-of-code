@@ -1,8 +1,5 @@
-const INPUT: &str = include_str!("../../../inputs/y25/d04/input.txt");
-// const INPUT: &str = include_str!("../../../pkgs/y25/d04/example.txt");
-
-pub fn main() {
-    let mut field: Vec<Vec<char>> = INPUT.lines().map(|line| line.chars().collect()).collect();
+pub fn main(input: &str) {
+    let mut field: Vec<Vec<char>> = input.lines().map(|line| line.chars().collect()).collect();
 
     let mut res = 0;
     let mut found_accessible = true;

@@ -1,9 +1,7 @@
-const INPUT: &str = include_str!("../../../inputs/y25/d02/input.txt");
-
-pub fn main() {
+pub fn main(input: &str) {
     let mut result = 0;
 
-    let input_vec: Vec<&str> = INPUT.split(',').collect();
+    let input_vec: Vec<&str> = input.split(',').collect();
 
     println!("Yeah, lets wait ....");
 

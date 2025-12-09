@@ -1,10 +1,7 @@
 use std::collections::HashMap;
 
-const INPUT: &str = include_str!("../../../inputs/y25/d08/input.txt");
-// const INPUT: &str = include_str!("../../../inputs/y25/d08/example.txt");
-
-pub fn main() {
-    let data: Vec<&str> = INPUT.lines().collect();
+pub fn main(input: &str) {
+    let data: Vec<&str> = input.lines().collect();
 
     let mut junc_list: Vec<Junction> = Vec::new();
 

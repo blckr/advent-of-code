@@ -1,7 +1,5 @@
-const INPUT: &str = include_str!("../../../inputs/y25/d03/input.txt");
-
-pub fn main() {
-    let input_arr: Vec<String> = INPUT.lines().map(String::from).collect();
+pub fn main(input: &str) {
+    let input_arr: Vec<String> = input.lines().map(String::from).collect();
     let mut res = 0;
 
     for val in input_arr {

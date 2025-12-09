@@ -1,8 +1,5 @@
-const INPUT: &str = include_str!("../../../inputs/y25/d04/input.txt");
-// const INPUT: &str = include_str!("../../../pkgs/y25/d04/example.txt");
-
-pub fn main() {
-    let input_arr: Vec<&str> = INPUT.lines().collect();
+pub fn main(input: &str) {
+    let input_arr: Vec<&str> = input.lines().collect();
     let mut res = 0;
 
     for y in 0..input_arr.len() {

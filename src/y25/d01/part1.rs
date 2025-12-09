@@ -1,7 +1,5 @@
-const INPUT: &str = include_str!("../../../inputs/y25/d01/input.txt");
-
-pub fn main() {
-    let input_vec: Vec<String> = INPUT.lines().map(String::from).collect();
+pub fn main(input: &str) {
+    let input_vec: Vec<String> = input.lines().map(String::from).collect();
 
     let mut position = 50;
     let mut clicks = 0;

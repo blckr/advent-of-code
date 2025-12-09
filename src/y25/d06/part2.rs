@@ -1,8 +1,5 @@
-const INPUT: &str = include_str!("../../../inputs/y25/d06/input.txt");
-// const INPUT: &str = include_str!("../../../inputs/y25/d06/example.txt");
-
-pub fn main() {
-    let data: Vec<Vec<char>> = INPUT.lines().map(|line| line.chars().collect()).collect();
+pub fn main(input: &str) {
+    let data: Vec<Vec<char>> = input.lines().map(|line| line.chars().collect()).collect();
 
     // println!("{:#?}", data);
 

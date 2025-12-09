@@ -1,15 +1,8 @@
+use crate::Calculation;
 use std::collections::HashMap;
 
-const INPUT: &str = include_str!("../../../inputs/y25/d07/input.txt");
-// const INPUT: &str = include_str!("../../../inputs/y25/d07/example.txt");
-
-pub enum Calculation {
-    Recursive,
-    Efficient,
-}
-
-pub fn main(calc_type: Calculation) {
-    let data: Vec<Vec<char>> = INPUT.lines().map(|v| v.chars().collect()).collect();
+pub fn main(input: &str, calc_type: Calculation) {
+    let data: Vec<Vec<char>> = input.lines().map(|v| v.chars().collect()).collect();
 
     let start_col = data[0].iter().position(|&c| c == 'S').unwrap();
 

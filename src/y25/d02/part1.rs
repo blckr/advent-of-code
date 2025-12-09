@@ -1,9 +1,7 @@
-const INPUT: &str = include_str!("../../../inputs/y25/d02/input.txt");
-
-pub fn main() {
+pub fn main(input: &str) {
     let mut result = 0;
 
-    let input_vec: Vec<&str> = INPUT.split(',').collect();
+    let input_vec: Vec<&str> = input.split(',').collect();
 
     for range in input_vec.iter() {
         if let Some((start, end)) = range.split_once('-') {

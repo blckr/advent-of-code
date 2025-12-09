@@ -1,8 +1,5 @@
-const INPUT: &str = include_str!("../../../inputs/y25/d07/input.txt");
-// const INPUT: &str = include_str!("../../../inputs/y25/d07/example.txt");
-
-pub fn main() {
-    let mut data: Vec<Vec<char>> = INPUT.lines().map(|v| v.chars().collect()).collect();
+pub fn main(input: &str) {
+    let mut data: Vec<Vec<char>> = input.lines().map(|v| v.chars().collect()).collect();
 
     let row_len = data.len();
     let col_len = data[0].len();
