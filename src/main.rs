@@ -24,6 +24,7 @@ fn main() {
     let day = project_arr[1].parse().unwrap_or(0);
     let part = project_arr[2].parse().unwrap_or(0);
 
+    println!("{}", FERRIS);
     println!("++++++++++++++++++++++++++++++++++++++++++");
     println!("Running Project {}.{}.{}", year, day, part);
 
@@ -100,3 +101,13 @@ fn main() {
     println!("++++++++++++++++++++++++++++++++++++++++++");
     println!("The solution for {project} is: {solution}");
 }
+const FERRIS: &'static str = r#"
+        _
+       * |\                           
+         |  \               
+    █ █  =====  █ █         
+    ▀█  ▄█████▄  █▀      Advent of Code
+     ▀▄███▀█▀███▄▀       by blckr
+     ▄▀███▀▀▀███▀▄ 
+     █ ▄▀▀▀▀▀▀▀▄ █       written in Rust
+    "#;
