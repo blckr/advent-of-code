@@ -50,7 +50,9 @@ fn main() {
                     _ => eprintln!("The Value {value} is not supported, use 'input' or 'example"),
                 },
                 "--path" => input_string = value.to_string(),
-                _ => eprintln!("The Key {key} is not supported"),
+                _ => eprintln!(
+                    "The Key {key} is not supported\nSupported Keys are: --method, --data, --path"
+                ),
             }
         }
     }
