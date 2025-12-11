@@ -106,8 +106,8 @@ const FERRIS: &'static str = r#"
        * |\                           
          |  \               
     █ █  =====  █ █         
-    ▀█  ▄█████▄  █▀      Advent of Code
-     ▀▄███▀█▀███▄▀       by blckr
+    ▀█  ▄█████▄  █▀    Advent of Code
+     ▀▄███▀█▀███▄▀     by blckr
      ▄▀███▀▀▀███▀▄ 
-     █ ▄▀▀▀▀▀▀▀▄ █       written in Rust
+     █ ▄▀▀▀▀▀▀▀▄ █     written in Rust
     "#;
